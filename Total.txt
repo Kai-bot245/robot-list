@@ -1,0 +1,22 @@
+1. Uno board with USB cable - $4.99
+https://www.microcenter.com/product/693141/inland-uno-r3-development-board-with-ch340-drives-atmega328p-microcontroller-module
+
+2. 2WD kit (motors, wheels, caster, AA holder, switch) - $4.48
+https://www.cytron.io/c-robotics-electronics/p-2wd-smart-robot-car-chassis
+
+3. TB6612FNG motor driver with STBY - $1.09
+https://www.aliexpress.us/item/3256812564220297.html
+
+4. 0.96 inch OLED, 4-pin I2C, headers soldered - $1.09
+https://www.aliexpress.us/item/3256804169233174.html
+
+5. 40 jumper wires, male-to-female - $0.82
+https://www.aliexpress.us/item/2255800661869344.html
+
+6. 4 AA batteries - $3.00
+https://www.dollargeneral.com/p/dg-home-aa-alkaline-batteries-4-pack/7028000067
+
+7. USB cable - $1.80
+https://www.monoprice.com/product?p_id=5436&utm_term=&utm_campaign=Shopping+%7C+Backstop&utm_source=google&utm_medium=cpc&hsa_acc=6614305189&hsa_cam=20583677266&hsa_grp=202016580848&hsa_ad=808464440879&hsa_src=g&hsa_tgt=pla-642538445403&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=20583677266&gclid=Cj0KCQiAxbjZBhCtARIsAKOx9-7pcSLU_9V2VHFZVS0ZKx-74kaLEFNzrCzXekH_i58-dhQXA7itcOoaAjGpEALw_wcB
+
+TOTAL: $17.27
